@@ -1,8 +1,8 @@
 {
-  "versionName": "0.4.10",
-  "versionCode": 18,
-  "apkUrl": "https://github.com/ravidbox-hue/RavidWatchlist-Releases/releases/download/v0.4.10-18/MY-Watchlist-TV-0.4.10-18.apk",
-  "sha256": "56cf73e07f4bb4125f77cebaad4f8898285c54490996ddb99d7e8d41d5808968",
-  "releaseNotes": "תיקון ניווט בשלט במסך הפרטים, כרטיסים נקיים יותר וסמל תואם למפעיל Android TV.",
-  "sizeBytes": 23484212
+  "versionName": "0.4.11",
+  "versionCode": 19,
+  "apkUrl": "https://github.com/ravidbox-hue/RavidWatchlist-Releases/releases/download/v0.4.11-19/MY-Watchlist-TV-0.4.11-19.apk",
+  "sha256": "e958db06386d1bccd99002bf1aab17ea83e0afab54ed09292148dfd1a6da43ac",
+  "releaseNotes": "מסננים מיושרים, מסגרת מיקוד אחידה ובאנר ייעודי למסך הבית של Android TV.",
+  "sizeBytes": 22548855
 }
