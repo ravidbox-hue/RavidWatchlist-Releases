@@ -1,8 +1,8 @@
 {
-  "versionName": "0.4.11",
-  "versionCode": 19,
-  "apkUrl": "https://github.com/ravidbox-hue/RavidWatchlist-Releases/releases/download/v0.4.11-19/MY-Watchlist-TV-0.4.11-19.apk",
-  "sha256": "e958db06386d1bccd99002bf1aab17ea83e0afab54ed09292148dfd1a6da43ac",
-  "releaseNotes": "מסננים מיושרים, מסגרת מיקוד אחידה ובאנר ייעודי למסך הבית של Android TV.",
-  "sizeBytes": 22548855
+  "versionName": "0.4.12",
+  "versionCode": 20,
+  "apkUrl": "https://github.com/ravidbox-hue/RavidWatchlist-Releases/releases/download/v0.4.12-20/MY-Watchlist-TV-0.4.12-20.apk",
+  "sha256": "62d8eae698fcff5af2f301778644d67a85bef3687dd1910c179d5fa5102407d1",
+  "releaseNotes": "באנר מסך בית חדש ללא טקסט, עם סמל הכורסה המאושר.",
+  "sizeBytes": 22775798
 }
