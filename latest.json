@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "0.4.4",
-  "apkUrl": "https://github.com/ravidbox-hue/RavidWatchlist-Releases/releases/download/v0.4.4-12/MY-Watchlist-0.4.4-12.apk",
-  "sha256": "779611834882997355b45e4dff4688e978c7e4db673e1024c04967fc73b3a135",
-  "releaseNotes": "MY Watchlist 0.4.4 (12)\n\nהצגת גודל קובץ העדכון לפני ההורדה.\nהורדה והתקנה בפעולה אחת, עם אימות SHA-256 וזהות החתימה לפני פתיחת מתקין Android.\nשיפור בדיקות העדכון בעת הפעלה וכיסוי תקלות רשת ואימות קובץ.\n\nהעדכון שומר על החתימה הקיימת. Android עדיין מבקש אישור התקנה רגיל.",
-  "sizeBytes": 23405078
+  "versionName": "0.4.7",
+  "versionCode": 15,
+  "apkUrl": "https://github.com/ravidbox-hue/RavidWatchlist-Releases/releases/download/v0.4.7-15/MY-Watchlist-TV-0.4.7-15.apk",
+  "sha256": "810ef9a7c4b503e58a833c0b6450f81f50b2a58f57ce38d6d384a8d5c3e84545",
+  "releaseNotes": "עדכוני גרסה מתוך הטלוויזיה עם הורדה מאומתת, חיווי התקדמות ואישור התקנה של Android.",
+  "sizeBytes": 23355930
 }
