@@ -1,8 +1,8 @@
 {
-  "versionName": "0.4.8",
-  "versionCode": 16,
-  "apkUrl": "https://github.com/ravidbox-hue/RavidWatchlist-Releases/releases/download/v0.4.8-16/MY-Watchlist-TV-0.4.8-16.apk",
-  "sha256": "4d17e2d20dd9083a02adbbc4d6b531e831de6ef51f55159f01aa0e708c77179d",
-  "releaseNotes": "עיצוב הספרייה והפרטים הותאם לאתר. הבחירה והמיקוד בשלט מוצגים בנפרד, והסרת כותר מעבירה אותו לארכיון לאחר אישור.",
-  "sizeBytes": 23892080
+  "versionName": "0.4.9",
+  "versionCode": 17,
+  "apkUrl": "https://github.com/ravidbox-hue/RavidWatchlist-Releases/releases/download/v0.4.9-17/MY-Watchlist-TV-0.4.9-17.apk",
+  "sha256": "a3a06d3634c2fd37240c8910bd0246fbb87ef951a1ed25e5955a5b80f815c285",
+  "releaseNotes": "כרטיסים אחידים, מסך פרטים משופר, חיפוש טריילרים, בדיקת עדכונים ידנית וסמל קולנוע חדש.",
+  "sizeBytes": 23764780
 }
